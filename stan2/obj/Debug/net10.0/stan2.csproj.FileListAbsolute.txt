@@ -1,0 +1,15 @@
+C:\Users\ryzja\source\repos\stan2\bin\Debug\net10.0\stan2.exe
+C:\Users\ryzja\source\repos\stan2\bin\Debug\net10.0\stan2.deps.json
+C:\Users\ryzja\source\repos\stan2\bin\Debug\net10.0\stan2.runtimeconfig.json
+C:\Users\ryzja\source\repos\stan2\bin\Debug\net10.0\stan2.dll
+C:\Users\ryzja\source\repos\stan2\bin\Debug\net10.0\stan2.pdb
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\stan2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\stan2.AssemblyInfoInputs.cache
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\stan2.AssemblyInfo.cs
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\stan2.csproj.CoreCompileInputs.cache
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\stan2.dll
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\refint\stan2.dll
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\stan2.pdb
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\stan2.genruntimeconfig.cache
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\ref\stan2.dll
+C:\Users\ryzja\source\repos\stan2\obj\Debug\net10.0\stan2.csproj.Up2Date

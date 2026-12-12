@@ -1,0 +1,59 @@
+{
+  "UserWallet": 500.00,
+  "CashBox": 200.00,
+  "OperatorTreasuryNet": 0,
+  "CashRevenue": 0,
+  "DigitalRevenue": 0,
+  "CardAccountBalance": 5000.00,
+  "PromoCode": "STUDENT20",
+  "PromoDiscountRate": 0.20,
+  "CompletedPurchasesCount": 0,
+  "HappyHourOrdersLeft": 0,
+  "HappyHourDiscountRate": 0.25,
+  "HappyHourPointsMultiplier": 2,
+  "HappyHourTriggerEveryPurchases": 3,
+  "HappyHourDurationOrders": 2,
+  "PointsPerZlotyEarned": 10,
+  "PointsPerZlotyRedeem": 5000,
+  "FreeSpinCostInPoints": 100000,
+  "FreeSpinBaseStake": 5.00,
+  "Inventory": [
+    {
+      "Code": 1,
+      "Name": "Cola",
+      "Price": 5.00,
+      "Quantity": 4,
+      "IsAgeRestricted": false
+    },
+    {
+      "Code": 2,
+      "Name": "Woda",
+      "Price": 3.00,
+      "Quantity": 5,
+      "IsAgeRestricted": false
+    },
+    {
+      "Code": 3,
+      "Name": "Sok",
+      "Price": 4.50,
+      "Quantity": 3,
+      "IsAgeRestricted": false
+    },
+    {
+      "Code": 4,
+      "Name": "Energetyk",
+      "Price": 6.50,
+      "Quantity": 3,
+      "IsAgeRestricted": true
+    }
+  ],
+  "VipDatabase": {
+    "500600700": {
+      "PhoneNumber": "500600700",
+      "Name": "Jan",
+      "Points": 120,
+      "FreeSpins": 1,
+      "TotalSpent": 0
+    }
+  }
+}
